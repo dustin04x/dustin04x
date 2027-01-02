@@ -1,14 +1,3 @@
- <div align="center">
-  <img src="./assets/skander-profile-header.svg" alt="Skander Wali — Security-minded systems. Software built to understand them." width="100%">
-</div>
-
-<div align="center">
-
-[GitHub](https://github.com/dustin04x) · [Portfolio](https://github.com/dustin04x/skander-wali-portfolio) · [LinkedIn](https://linkedin.com/in/skander-wali-901040391) · [Email](mailto:skanderwali@protonmail.com)
-
-</div>
-
----
 
 ## 01 / PROFILE
 
